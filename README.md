@@ -31,3 +31,6 @@ Add commands as modules under category folders in `Commands/`, exporting `name` 
 
 ## Security
 Never commit `.env` or session credentials. Restrict Telegram owner IDs. Keep the dashboard on localhost unless protected by HTTPS and network access controls. Only link accounts you own or are authorized to administer.
+
+## Render deployment
+Create a Render **Web Service** connected to this repository. Use build command `npm install` and start command `npm start`. The dashboard binds to `0.0.0.0` and uses Render's injected `PORT` automatically. Set `DASHBOARD_PASSWORD`, `TELEGRAM_BOT_TOKEN`, and `TELEGRAM_OWNER_IDS` in Render Environment. Do not set `DASHBOARD_HOST` to `127.0.0.1` on Render.
