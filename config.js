@@ -15,7 +15,7 @@ module.exports=Object.freeze({
   user:process.env.DASHBOARD_USER||'admin',
   password:process.env.DASHBOARD_PASSWORD||'',
   // Render requires public services to bind to 0.0.0.0.
-  host:process.env.DASHBOARD_HOST||'0.0.0.0',
+  host:'0.0.0.0',
   // Render injects PORT at runtime; use it instead of a hard-coded port.
   port:Math.max(1,Number.parseInt(process.env.PORT||process.env.DASHBOARD_PORT||'3000',10))
  }
